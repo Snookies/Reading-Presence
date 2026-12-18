@@ -1,0 +1,5 @@
+
+pypresence
+pywin32
+pystray
+Pillow
