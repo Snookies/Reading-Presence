@@ -73,7 +73,3 @@ The tray tooltip displays the currently detected document, or indicates when the
 - [pystray](https://github.com/moses-palmer/pystray)
 - [Pillow](https://python-pillow.org/)
 - [pywin32](https://github.com/mhammond/pywin32)
-
-## License
-
-See [LICENSE](LICENSE) for license information.
